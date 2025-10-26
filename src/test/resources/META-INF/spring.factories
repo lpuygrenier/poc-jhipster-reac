@@ -1,0 +1,4 @@
+org.springframework.test.context.ContextCustomizerFactory = \
+    fr.el.pocjhipsterreact.config.\
+    SqlTestContainersSpringContextCustomizerFactory,fr.el.pocjhipsterreact.\
+    config.RedisTestContainersSpringContextCustomizerFactory
