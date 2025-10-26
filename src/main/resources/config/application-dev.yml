@@ -30,15 +30,24 @@ spring:
   jackson:
     serialization:
       indent-output: true
-  datasource:
-    type: com.zaxxer.hikari.HikariDataSource
-    url: jdbc:postgresql://localhost:5432/pocjhipsterreact
-    username: pocjhipsterreact
-    password:
-    hikari:
-      poolName: Hikari
-      auto-commit: false
-  liquibase:
+   datasource:
+     type: com.zaxxer.hikari.HikariDataSource
+     url: jdbc:postgresql://localhost:5432/pocjhipsterreact
+     username: pocjhipsterreact
+     password:
+     hikari:
+       poolName: Hikari
+       auto-commit: false
+   second-datasource:
+     type: com.zaxxer.hikari.HikariDataSource
+     url: jdbc:h2:mem:oracle;MODE=Oracle;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+     username: sa
+     password:
+     driver-class-name: org.h2.Driver
+     hikari:
+       poolName: HikariOracle
+       auto-commit: false
+   liquibase:
     # Remove 'faker' if you do not want the sample data to be loaded automatically
     contexts: dev, faker
   messages:
